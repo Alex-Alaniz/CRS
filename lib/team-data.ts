@@ -123,16 +123,6 @@ export const teamMembers: TeamProfile[] = [
     credential: "PMP, Lean Six Sigma Black Belt, CSM, SAFe, OSHA 30",
   },
   {
-    name: "Michael Aswell Sr.",
-    role: "SENIOR SAFETY PROFESSIONAL",
-    initials: "MS",
-    image: "/team/michael-aswell-profile.jpg",
-    imageAlt: "Michael Aswell Sr. CRS senior safety professional profile portrait",
-    bio: "Michael Aswell Sr. is a senior safety professional with more than 40 years across commercial construction and industrial work, including more than 20 years as a safety director. His experience includes site safety management, data center work, owner-representative safety, safety walks, audits, toolbox talks, scaffold inspections, hot-work coordination, accident prevention, and training teams toward zero-incident goals.",
-    department: "SAFE",
-    credential: "OSHA Authorized Trainer, Master, SHEP, CSHO, SSH",
-  },
-  {
     name: "East Coast Bilingual Safety Professional",
     role: "BILINGUAL SAFETY PROFESSIONAL",
     initials: "EC",
@@ -145,7 +135,7 @@ export const teamMembers: TeamProfile[] = [
 export const homepageTeam = [
   leadership[0],
   teamMembers.find((member) => member.name === "David Armstrong"),
-  teamMembers.find((member) => member.name === "Michael Aswell Sr."),
+  teamMembers.find((member) => member.name === "Kingsley Ifah"),
 ].filter((member): member is TeamProfile => Boolean(member))
 
 export const orgData: OrgNode = {
@@ -207,14 +197,6 @@ export const orgData: OrgNode = {
               name: "Francisco",
               role: "SAFETY PROFESSIONAL",
               initials: "FR",
-              department: "SAFE",
-            },
-            {
-              id: "michael-aswell",
-              name: "Michael Aswell Sr.",
-              role: "SENIOR SAFETY PROFESSIONAL",
-              image: "/team/michael-aswell-profile.jpg",
-              initials: "MS",
               department: "SAFE",
             },
             {
