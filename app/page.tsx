@@ -94,6 +94,19 @@ export default function HomePage() {
     <>
       <Header />
       <main className="bg-[#0a1628]">
+        {/* Banner */}
+        <section className="pt-[68px] lg:pt-[84px] bg-[#0a1628]">
+          <Image
+            src="/crs-banner.jpg"
+            alt="Controlled Risk Services LLC: Integrity, Protection, Excellence"
+            width={2056}
+            height={765}
+            priority
+            sizes="100vw"
+            className="w-full h-auto"
+          />
+        </section>
+
         {/* Hero Section */}
         <section className="relative min-h-screen flex items-center pt-20 overflow-hidden">
           {/* American flag overlay in corner */}

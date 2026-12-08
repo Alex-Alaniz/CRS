@@ -44,11 +44,11 @@ export function Header() {
           {/* Logo */}
           <Link href="/" className="flex items-center gap-3 group">
             <Image
-              src="/crs-mark.jpg"
-              alt="CRS logo"
+              src="/crs-seal-logo.png"
+              alt="Controlled Risk Services LLC seal"
               width={52}
               height={52}
-              className="h-12 w-12 rounded-sm bg-white object-contain p-1"
+              className="h-12 w-12 object-contain"
             />
             <div className="flex flex-col">
               <span className="text-2xl lg:text-3xl font-bold tracking-wider text-metallic">

@@ -31,11 +31,11 @@ export function Footer() {
           <div className="lg:col-span-1">
             <Link href="/" className="inline-flex items-center gap-3 mb-6">
               <Image
-                src="/crs-mark.jpg"
-                alt="CRS logo"
+                src="/crs-seal-logo.png"
+                alt="Controlled Risk Services LLC seal"
                 width={52}
                 height={52}
-                className="h-12 w-12 rounded-sm bg-white object-contain p-1"
+                className="h-12 w-12 object-contain"
               />
               <div>
                 <span className="text-2xl font-bold text-metallic tracking-wider">CRS</span>

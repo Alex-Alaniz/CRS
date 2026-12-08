@@ -67,7 +67,7 @@ export const metadata: Metadata = {
     ],
   },
   icons: {
-    icon: '/crs-mark.jpg',
+    icon: '/crs-seal-logo.png',
     apple: '/apple-icon.png',
   },
 }
