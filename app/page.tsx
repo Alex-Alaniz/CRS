@@ -246,11 +246,17 @@ export default function HomePage() {
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-[#0a1628]/30 to-transparent" />
                   
                   {/* CRS Badge overlay */}
-                  <div className="absolute top-6 right-6 w-24 h-24 rounded-full border-4 border-[#d4a955] bg-[#0f2140]/90 flex items-center justify-center">
-                    <div className="text-center">
-                      <p className="text-xl font-bold text-metallic">CRS</p>
-                      <p className="text-[6px] text-[#d4a955] tracking-wider">EST. 1996</p>
-                    </div>
+                  <div className="absolute top-6 right-6 flex flex-col items-center gap-2">
+                    <Image
+                      src="/crs-seal-logo.png"
+                      alt="Controlled Risk Services seal"
+                      width={112}
+                      height={112}
+                      className="w-28 h-28 object-contain drop-shadow-lg"
+                    />
+                    <p className="px-2 py-0.5 bg-[#0f2140]/90 border border-[#d4a955] text-[10px] font-semibold text-[#d4a955] tracking-wider">
+                      EST. 2023
+                    </p>
                   </div>
                   
                   <div className="absolute bottom-0 left-0 right-0 p-6 bg-gradient-to-t from-[#0a1628] to-transparent">
