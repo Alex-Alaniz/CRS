@@ -20,6 +20,12 @@ export type OrgNode = {
   children?: OrgNode[]
 }
 
+// People listed here are hidden everywhere on the site (team page, homepage, org chart).
+// Their profiles stay in this file. Remove a name from this list to show that person again.
+export const hiddenMembers: string[] = ["David Armstrong"]
+
+const isVisible = (name: string) => !hiddenMembers.includes(name)
+
 // Bios stay conservative where full supporting detail was not recoverable.
 export const leadership: TeamProfile[] = [
   {
@@ -35,7 +41,7 @@ export const leadership: TeamProfile[] = [
   },
 ]
 
-export const teamMembers: TeamProfile[] = [
+const allTeamMembers: TeamProfile[] = [
   {
     name: "April Donley",
     role: "HSE PROFESSIONAL",
@@ -132,13 +138,15 @@ export const teamMembers: TeamProfile[] = [
   },
 ]
 
+export const teamMembers: TeamProfile[] = allTeamMembers.filter((member) => isVisible(member.name))
+
 export const homepageTeam = [
   leadership[0],
   teamMembers.find((member) => member.name === "David Armstrong"),
   teamMembers.find((member) => member.name === "Kingsley Ifah"),
 ].filter((member): member is TeamProfile => Boolean(member))
 
-export const orgData: OrgNode = {
+const fullOrgData: OrgNode = {
   id: "founder",
   name: "Carlos Castro",
   role: "FOUNDER & CEO",
@@ -286,3 +294,12 @@ export const orgData: OrgNode = {
     },
   ],
 }
+
+const hideMembers = (node: OrgNode): OrgNode => ({
+  ...node,
+  children: node.children
+    ?.filter((child) => isVisible(child.name))
+    .map(hideMembers),
+})
+
+export const orgData: OrgNode = hideMembers(fullOrgData)
