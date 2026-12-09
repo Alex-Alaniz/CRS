@@ -58,6 +58,7 @@ const certifications = [
   "Fall Protection Competent",
   "Hazmat Operations Level",
   "NFPA 70E Electrical Safety",
+  "USACE EM 385-1-1",
 ]
 
 export default function AboutPage() {
