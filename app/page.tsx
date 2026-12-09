@@ -20,6 +20,7 @@ import {
 import { Header } from "@/components/header"
 import { Footer } from "@/components/footer"
 import { homepageTeam, type TeamProfile } from "@/lib/team-data"
+import { IntroVideo } from "@/components/intro-video"
 
 const services = [
   {
@@ -105,6 +106,22 @@ export default function HomePage() {
             sizes="100vw"
             className="w-full h-auto"
           />
+        </section>
+
+        {/* Intro video */}
+        <section className="bg-[#0a1628] border-b border-[#1e3a5f] py-16">
+          <div className="max-w-7xl mx-auto px-6 lg:px-8 grid md:grid-cols-2 gap-10 items-center">
+            <div>
+              <p className="text-xs font-semibold text-[#d4a955] tracking-widest mb-4">WATCH OUR INTRO</p>
+              <h2 className="text-3xl md:text-4xl font-bold text-[#f0f4f8] mb-4">
+                Meet Controlled Risk Services
+              </h2>
+              <p className="text-[#8ba3c7] leading-relaxed">
+                A short introduction to who we are and how we protect people while keeping projects moving. Press play to watch.
+              </p>
+            </div>
+            <IntroVideo />
+          </div>
         </section>
 
         {/* Hero Section */}
