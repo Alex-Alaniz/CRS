@@ -39,7 +39,7 @@ const timeline = [
     description: "Pursued a degree in Environmental Health & Safety, combining field experience with formal education.",
   },
   {
-    year: "2015",
+    year: "2023",
     title: "CRS Founded",
     description: "Controlled Risk Services is established with a mission to prioritize safety professionals and deliver exceptional results.",
   },
