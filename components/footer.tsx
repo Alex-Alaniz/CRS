@@ -15,6 +15,7 @@ const footerLinks = {
     { name: "Construction Manager", href: "/services" },
     { name: "Cost Manager", href: "/services" },
     { name: "Field Safety Professional", href: "/services" },
+    { name: "Bilingual Safety Services", href: "/services" },
   ],
 }
 

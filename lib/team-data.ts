@@ -128,14 +128,6 @@ const allTeamMembers: TeamProfile[] = [
     department: "PM",
     credential: "PMP, Lean Six Sigma Black Belt, CSM, SAFe, OSHA 30",
   },
-  {
-    name: "East Coast Bilingual Safety Professional",
-    role: "BILINGUAL SAFETY PROFESSIONAL",
-    initials: "EC",
-    bio: "This East Coast bilingual safety professional supports projects that need clear field communication, safety coordination, and multilingual support for diverse work crews.",
-    department: "EAST",
-    credential: "Bilingual field communication",
-  },
 ]
 
 export const teamMembers: TeamProfile[] = allTeamMembers.filter((member) => isVisible(member.name))
@@ -239,13 +231,6 @@ const fullOrgData: OrgNode = {
           image: "/team/roberto-alonzo-profile.jpg",
           initials: "RA",
           department: "AVI",
-        },
-        {
-          id: "east-coast-bilingual-safety",
-          name: "East Coast Bilingual Safety Professional",
-          role: "BILINGUAL SAFETY PROFESSIONAL",
-          initials: "EC",
-          department: "EAST",
         },
       ],
     },
