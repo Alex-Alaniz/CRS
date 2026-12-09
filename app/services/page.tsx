@@ -69,7 +69,7 @@ const mainServices = [
   {
     icon: Languages,
     title: "Bilingual Safety Services",
-    description: "We offer bilingual safety services and safety professionals for projects with diverse work crews, including East Coast projects. Clear communication is part of a safe jobsite, so our bilingual professionals make sure every worker understands the hazards, the controls, and the plan for the day.",
+    description: "We offer bilingual safety services and safety professionals for projects with diverse work crews nationwide. Clear communication is part of a safe jobsite, so our bilingual professionals make sure every worker understands the hazards, the controls, and the plan for the day.",
     features: [
       "Bilingual safety professionals on site",
       "Safety orientations and toolbox talks in workers' language",
