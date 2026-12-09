@@ -32,7 +32,7 @@ export const leadership: TeamProfile[] = [
     name: "Carlos Castro",
     role: "FOUNDER & CEO",
     initials: "CC",
-    image: "/team/carlos-castro-profile.jpg",
+    image: "/team/carlos-castro-profile-v2.jpg",
     imageAlt: "Carlos Castro CRS founder and CEO profile portrait",
     bio: "Carlos Castro founded Controlled Risk Services after nearly three decades in construction and oil field operations. He leads CRS with a field-first approach: protect the people doing the work, support the safety professionals guiding the work, and give clients accountable leadership on demanding projects.",
     department: "EXEC",
@@ -142,7 +142,7 @@ const fullOrgData: OrgNode = {
   id: "founder",
   name: "Carlos Castro",
   role: "FOUNDER & CEO",
-  image: "/team/carlos-castro-profile.jpg",
+  image: "/team/carlos-castro-profile-v2.jpg",
   children: [
     {
       id: "client-delivery",
