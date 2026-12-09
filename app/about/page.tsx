@@ -57,6 +57,7 @@ const certifications = [
   "Confined Space Entry Certified",
   "Fall Protection Competent",
   "Hazmat Operations Level",
+  "NFPA 70E Electrical Safety",
 ]
 
 export default function AboutPage() {
