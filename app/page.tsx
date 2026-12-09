@@ -549,7 +549,7 @@ export default function HomePage() {
                 >
                   <div className="aspect-[3/4] relative border-2 border-[#1e3a5f] overflow-hidden mb-4 group-hover:border-[#c41e3a] transition-colors">
                     <ProfileVisual member={member} />
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-transparent to-transparent" />
+                    <div className="absolute inset-x-0 bottom-0 h-1/6 bg-gradient-to-t from-[#0a1628] to-transparent" />
                     
                     {/* USA badge */}
                     <div className="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#0f2140] border border-[#d4a955] flex items-center justify-center">

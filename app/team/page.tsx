@@ -103,7 +103,7 @@ export default function TeamPage() {
                   <div className="relative border-2 border-[#1e3a5f] overflow-hidden mb-6 group-hover:border-[#c41e3a] transition-colors">
                     <div className="aspect-[3/4] relative">
                       <ProfileVisual member={member} />
-                      <div className="absolute inset-0 bg-gradient-to-t from-[#0a1628] via-transparent to-transparent" />
+                      <div className="absolute inset-x-0 bottom-0 h-1/6 bg-gradient-to-t from-[#0a1628] to-transparent" />
                     </div>
                     
                     {/* USA Badge */}
